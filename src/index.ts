@@ -1,4 +1,4 @@
 function greet(name: string): string {
   return `Hello, ${name}`;
 }
-console.log(greet("Engineer"));
+console.log(greet("Software Engineer"));
